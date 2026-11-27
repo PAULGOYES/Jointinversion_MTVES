@@ -1,0 +1,2 @@
+method,scenario,epochs_per_inversion,n_inversions,time_definition,mean_seconds,std_seconds,median_seconds,min_seconds,max_seconds,representative_seconds,accelerator_reported_by_strategy,replicas,tensorflow_version
+Physics-guided neural inversion,"2% noise, fixed realization",500,30,wall-clock after one graph warm-up; 500 training iterations plus final prediction,1.944354133600003,0.07041085873141759,1.9333710540001903,1.871542197999588,2.247533047000161,1.970292266999877,CPU,1,2.21.0

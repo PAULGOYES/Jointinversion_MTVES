@@ -1,0 +1,2 @@
+baseline_spec,same_fixed_2pct_as_proposed,noise_seed,shared_2pct_sha256,alpha,starting_resistivity_Ohm_m,lower_bound_Ohm_m,upper_bound_Ohm_m,regularization,beta_estimator,beta0_ratio,beta_schedule_used,max_iterations,true_model_used_for_selection
+original_fixed_beta,True,4048398424,5d5234603c7281b773a567c3684422f9aed31454e64dfc259ae59a2821685d03,0.800000011920929,100.0,1.0,1000.0,first-order L2 smoothness,BetaEstimate_ByEig,0.2,False,50,False
